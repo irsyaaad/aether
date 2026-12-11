@@ -892,21 +892,27 @@ footer a:hover{color:#FFD978}
   left:22px;
   bottom:22px;
   z-index:90;
-  background:linear-gradient(135deg,#FFD978,#F29B3A) !important;
-  color:#23405D !important;
-  width:68px;
-  height:68px;
+  background:linear-gradient(135deg,#25D366,#128C7E) !important;
+  color:#ffffff !important;
+  width:62px;
+  height:62px;
   border-radius:50%;
-  display:grid;
-  place-items:center;
-  font-weight:900;
-  font-size:13px;
-  box-shadow:0 14px 30px rgba(242,155,58,.35);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 12px 28px rgba(37,211,102,.38);
   border:3px solid #fff !important;
-  transition:transform 0.2s ease;
+  transition:transform 0.2s ease, box-shadow 0.2s ease;
 }
-.float-help:hover{transform:scale(1.08)}
-.float-help small{font-size:9px;display:block;line-height:1.1;text-align:center}
+.float-help:hover{
+  transform:scale(1.08);
+  box-shadow:0 16px 34px rgba(37,211,102,.48);
+}
+.float-help svg{
+  width:32px;
+  height:32px;
+  display:block;
+}
 
 /* CONFETTI */
 .confetti-piece{
@@ -1486,9 +1492,10 @@ footer a:hover{color:#FFD978}
 </main>
 
 <!-- FLOATING WA BUTTON -->
-<a class="float-help" href="https://wa.me/6281234567890?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20analisis%20data" target="_blank" rel="noopener">
-  WA
-  <small>Need Help?</small>
+<a class="float-help" href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20analisis%20data" target="_blank" rel="noopener" aria-label="Konsultasi via WhatsApp" title="Konsultasi via WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+    <path d="M16.002 2.667C8.636 2.667 2.667 8.636 2.667 16c0 2.351.615 4.645 1.784 6.667L2.667 29.333l6.83-1.79A13.27 13.27 0 0 0 16.002 29.333C23.364 29.333 29.333 23.364 29.333 16S23.364 2.667 16.002 2.667zm7.767 18.887c-.325.918-1.915 1.754-2.642 1.86-.676.098-1.533.14-2.473-.157-.57-.182-1.302-.423-2.24-.828-3.943-1.703-6.518-5.676-6.716-5.94-.196-.263-1.602-2.132-1.602-4.066 0-1.935 1.012-2.885 1.372-3.278.36-.393.786-.491 1.048-.491.262 0 .524.002.754.014.242.012.566-.092.885.675.327.786 1.113 2.721 1.211 2.918.098.197.164.426.033.688-.131.262-.197.426-.393.655-.197.23-.414.512-.59.688-.197.197-.402.41-.173.803.23.393 1.02 1.683 2.19 2.726 1.504 1.341 2.771 1.757 3.164 1.953.393.197.623.164.852-.098.23-.262.983-1.147 1.245-1.541.262-.393.524-.328.885-.197.361.131 2.294 1.082 2.687 1.278.393.197.655.295.754.459.098.164.098.95-.228 1.868z"/>
+  </svg>
 </a>
 
 <!-- FOOTER -->
