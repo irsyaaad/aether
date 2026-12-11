@@ -355,6 +355,14 @@ class LandingController extends Controller
     }
 
     /**
+     * Halaman Quiz Scholarship Persona Aether.
+     */
+    public function quizScholarshipPersona()
+    {
+        return view('pages.quiz-scholarship-persona');
+    }
+
+    /**
      * Halaman Testimoni & Kisah Sukses Klien.
      */
     public function testimoni()

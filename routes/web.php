@@ -15,6 +15,7 @@ Route::get('/mentoring-beasiswa', 'LandingController@mentoringBeasiswa')->name('
 Route::get('/mentoring-lomba', 'LandingController@mentoringLomba')->name('landing.mentoring-lomba');
 Route::get('/ai-research', 'LandingController@aiResearch')->name('landing.ai-research');
 Route::get('/quiz', 'LandingController@quiz')->name('landing.quiz');
+Route::get('/quiz/scholarship-persona', 'LandingController@quizScholarshipPersona')->name('landing.quiz.scholarship-persona');
 Route::get('/keunggulan', 'LandingController@keunggulan')->name('landing.keunggulan');
 Route::get('/testimoni', 'LandingController@testimoni')->name('landing.testimoni');
 Route::get('/faq', 'LandingController@faq')->name('landing.faq');

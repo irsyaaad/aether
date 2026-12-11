@@ -63,7 +63,8 @@
     display: flex;
     align-items: center;
     gap: 18px;
-    padding: 14px 0 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
   }
   .pub-brand-link {
     display: flex;
@@ -73,7 +74,7 @@
     flex-shrink: 0;
   }
   .pub-brand-logo-img {
-    height: 48px;
+    height: 72px;
     width: auto;
     object-fit: contain;
     display: block;
@@ -171,7 +172,8 @@
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    padding: 12px 0 14px;
+    padding-top: 10px;
+    padding-bottom: 12px;
     font-size: 14px;
     border-top: 1px solid #F1F5F9;
     position: relative;
@@ -317,7 +319,7 @@
     .pub-nav2 { flex-wrap: wrap; justify-content: center; gap: 12px 18px; }
   }
   @media(max-width: 640px) {
-    .pub-brand-logo-img { height: 38px; }
+    .pub-brand-logo-img { height: 52px; }
     .pub-search { order: 3; width: 100%; }
     .pub-nav2 { overflow: visible; flex-wrap: wrap; gap: 8px 12px; justify-content: flex-start; padding-bottom: 12px; }
   }
@@ -390,7 +392,18 @@
     </div>
 
     <a href="{{ route('landing.ai-research') }}" class="{{ request()->routeIs('landing.ai-research') ? 'active' : '' }}">AI Research</a>
-    <a href="{{ route('landing.quiz') }}" class="{{ request()->routeIs('landing.quiz') ? 'active' : '' }}">Quiz Aether</a>
+
+    <div class="pub-nav2-dropdown {{ request()->routeIs('landing.quiz', 'landing.quiz.scholarship-persona') ? 'active' : '' }}">
+      <button type="button" class="pub-nav2-dropdown-toggle">
+        Quiz Aether
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+      <div class="pub-nav2-dropdown-menu">
+        <a href="{{ route('landing.quiz') }}" class="{{ request()->routeIs('landing.quiz') ? 'active' : '' }}">Quiz Kesiapan Riset</a>
+        <a href="{{ route('landing.quiz.scholarship-persona') }}" class="{{ request()->routeIs('landing.quiz.scholarship-persona') ? 'active' : '' }}">Quiz Scholarship Persona</a>
+      </div>
+    </div>
+
     <a href="{{ route('landing.keunggulan') }}" class="{{ request()->routeIs('landing.keunggulan') ? 'active' : '' }}">Keunggulan &amp; Alur</a>
     <a href="{{ route('landing.testimoni') }}" class="{{ request()->routeIs('landing.testimoni') ? 'active' : '' }}">Testimoni</a>
     <a href="{{ route('landing.faq') }}" class="{{ request()->routeIs('landing.faq') ? 'active' : '' }}">FAQ</a>
