@@ -81,7 +81,7 @@
                     Kirimkan draf artikelmu untuk screening awal gratis bersama tim editorial Aether Science Publisher.
                 </p>
             </div>
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20screening%20naskah%20artikel%20jurnal" target="_blank" class="px-8 py-3.5 rounded-2xl font-bold text-[#102654] bg-[#FFD978] hover:bg-[#F6C75A] transition shadow-lg shrink-0">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20screening%20naskah%20artikel%20jurnal" target="_blank" class="px-8 py-3.5 rounded-2xl font-bold text-[#102654] bg-[#FFD978] hover:bg-[#F6C75A] transition shadow-lg shrink-0">
                 Kirim Draf Naskah
             </a>
         </div>

@@ -44,7 +44,7 @@
                         <li>📜 E-Sertifikat 32 JP terverifikasi QR</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20SmartPLS" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20SmartPLS" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow">
                     Daftar Kelas SmartPLS
                 </a>
             </div>
@@ -63,7 +63,7 @@
                         <li>📜 E-Sertifikat Resmi Aether</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20SPSS" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20SPSS" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition shadow">
                     Daftar Kelas SPSS
                 </a>
             </div>
@@ -82,7 +82,7 @@
                         <li>📜 E-Sertifikat Resmi Aether</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20NVivo" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition border border-emerald-200">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20daftar%20Workshop%20NVivo" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition border border-emerald-200">
                     Daftar Kelas NVivo
                 </a>
             </div>

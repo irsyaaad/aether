@@ -44,7 +44,7 @@
                         <li>✓ Simulasi tanya jawab sidang 1-on-1</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Skripsi%20S1" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Skripsi%20S1" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow">
                     Konsultasi Skripsi
                 </a>
             </div>
@@ -66,7 +66,7 @@
                         <li>✓ Garansi pendampingan sampai wisuda</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Tesis%20S2" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Tesis%20S2" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition shadow">
                     Konsultasi Tesis
                 </a>
             </div>
@@ -85,7 +85,7 @@
                         <li>✓ Bantuan penulisan artikel Scopus Q1/Q2</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Disertasi%20S3" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-[#102654] bg-[#FFD978] hover:bg-[#F6C75A] transition shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20butuh%20Mentoring%20Disertasi%20S3" target="_blank" class="mt-8 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-[#102654] bg-[#FFD978] hover:bg-[#F6C75A] transition shadow">
                     Konsultasi Disertasi
                 </a>
             </div>

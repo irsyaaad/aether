@@ -64,7 +64,7 @@
                 <h3 class="text-2xl font-bold text-[#102654]">Tertarik Belajar AI untuk Riset Akademik?</h3>
                 <p class="text-slate-600 text-sm mt-1">Konsultasikan kebutuhan tools AI dan bibliometrik untuk riset tesis atau artikel jurnalmu.</p>
             </div>
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Layanan%20AI%20Research" target="_blank" class="px-8 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow shrink-0">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Layanan%20AI%20Research" target="_blank" class="px-8 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow shrink-0">
                 Konsultasi AI Research
             </a>
         </div>

@@ -1189,7 +1189,7 @@ footer a:hover{color:#FFD978}
               <li>Missing value / outlier check</li>
               <li>Data siap analisis</li>
             </ul>
-            <a class="cta" href="#cta">Cek Data Saya</a>
+            <a class="cta" href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20Cek%20Data%20Saya%20(Paket%20Data%20Starter)" target="_blank" rel="noopener">Cek Data Saya</a>
           </div>
         </article>
 
@@ -1528,7 +1528,7 @@ footer a:hover{color:#FFD978}
         <p>
           Email: <a href="mailto:aetherpersadavidya@gmail.com">aetherpersadavidya@gmail.com</a><br/>
           Instagram: <a href="https://instagram.com/aetherpersadavidya" target="_blank" rel="noopener">@aetherpersadavidya</a><br/>
-          WhatsApp: +62 812-3456-7890<br/>
+          WhatsApp: +62 851-9697-6282<br/>
           Indonesia
         </p>
       </div>

@@ -122,7 +122,7 @@
                 <div class="text-xs text-slate-500">Diskusikan bersama tim mentor metodologi Aether Data Lab tanpa dipungut biaya diagnosis awal.</div>
             </div>
             <a
-                href="https://wa.me/6285745143123?text={{ urlencode('Halo Aether Data Lab, saya membaca artikel "' . $article['title'] . '" dan ingin konsultasi data riset saya.') }}"
+                href="https://wa.me/6285196976282?text={{ urlencode('Halo Aether Data Lab, saya membaca artikel "' . $article['title'] . '" dan ingin konsultasi data riset saya.') }}"
                 target="_blank"
                 class="px-6 py-3 rounded-xl bg-[#2B8BD1] hover:bg-[#1768B5] text-white font-bold text-xs shadow-lg shadow-sky-500/20 whitespace-nowrap transition"
             >

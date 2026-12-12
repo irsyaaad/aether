@@ -55,7 +55,7 @@
           'contactPoint' => [
             [
               '@type' => 'ContactPoint',
-              'telephone' => '+6285745143123',
+              'telephone' => '+6285196976282',
               'contactType' => 'customer service & consultation',
               'areaServed' => 'ID',
               'availableLanguage' => ['Indonesian', 'English'],
@@ -191,7 +191,7 @@
                 <h3 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Pusat Konsultasi</h3>
                 <address class="not-italic text-xs sm:text-sm text-slate-300 space-y-2">
                     <p>Research &amp; Analytics Consulting Hub — Layanan Bimbingan Online se-Indonesia &amp; Offline Sesi Terjadwal</p>
-                    <p class="pt-2"><strong class="text-white">WhatsApp:</strong> +62 857-4514-3123</p>
+                    <p class="pt-2"><strong class="text-white">WhatsApp:</strong> +62 851-9697-6282</p>
                     <p><strong class="text-white">Email:</strong> contact@aetherdatalab.com</p>
                     <p><strong class="text-white">Jam Bimbingan:</strong> Setiap Hari 08.00 - 22.00 WIB</p>
                 </address>

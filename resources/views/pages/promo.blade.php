@@ -50,7 +50,7 @@
                         <li class="flex items-center gap-2">✅ Lembar simulasi Q&amp;A sidang</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20klaim%20Promo%20Bundling%20AETHERSIDANG" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow-md">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20klaim%20Promo%20Bundling%20AETHERSIDANG" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow-md">
                     Klaim Promo Ini
                 </a>
             </div>
@@ -77,7 +77,7 @@
                         <li class="flex items-center gap-2">✅ Pengecekan sitasi &amp; daftar pustaka</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20klaim%20Free%20Turnitin%20AETHERFREEPASS" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#F29B3A] to-[#F6C75A] hover:opacity-95 shadow-md">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20klaim%20Free%20Turnitin%20AETHERFREEPASS" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#F29B3A] to-[#F6C75A] hover:opacity-95 shadow-md">
                     Klaim Bonus Ini
                 </a>
             </div>
@@ -104,7 +104,7 @@
                         <li class="flex items-center gap-2">✅ Akses materi workshop gratis</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20tanya%20Promo%20Squad%20AETHERSQUAD" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-[#102654] hover:bg-[#1768B5] transition shadow-md">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20tanya%20Promo%20Squad%20AETHERSQUAD" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-[#102654] hover:bg-[#1768B5] transition shadow-md">
                     Konsultasi Promo Tim
                 </a>
             </div>

@@ -199,7 +199,7 @@ function finishQuiz() {
   document.getElementById("resultDesc").textContent = res.desc;
 
   const waMsg = encodeURIComponent(`Halo Aether Data Lab, saya sudah menyelesaikan Quiz Kesiapan Riset dengan skor ${qscore}/50 (Kategori: ${res.title}). Saya ingin konsultasi lanjutan.`);
-  document.getElementById("waResultBtn").href = `https://wa.me/6285745143123?text=${waMsg}`;
+  document.getElementById("waResultBtn").href = `https://wa.me/6285196976282?text=${waMsg}`;
 }
 
 function restartQuiz() {

@@ -48,7 +48,7 @@
                         <li class="flex items-center gap-1.5">✓ Garansi revisi gratis</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Kuantitatif%20SPSS" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-[#1768B5] bg-sky-50 hover:bg-sky-100 transition border border-sky-200">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Kuantitatif%20SPSS" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-[#1768B5] bg-sky-50 hover:bg-sky-100 transition border border-sky-200">
                     Pilih Paket SPSS
                 </a>
             </div>
@@ -74,7 +74,7 @@
                         <li class="flex items-center gap-1.5">✓ Bimbingan 1-on-1 sampai paham</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20SEM%20SmartPLS" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20SEM%20SmartPLS" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] hover:opacity-95 shadow">
                     Pilih Paket SEM
                 </a>
             </div>
@@ -97,7 +97,7 @@
                         <li class="flex items-center gap-1.5">✓ Garansi perbaikan dosen</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Ekonometrika%20EViews" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition border border-emerald-200">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Ekonometrika%20EViews" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition border border-emerald-200">
                     Pilih Paket Ekonometrika
                 </a>
             </div>
@@ -120,7 +120,7 @@
                         <li class="flex items-center gap-1.5">✓ Konsultasi langsung mentor</li>
                     </ul>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Kualitatif%20NVivo" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-amber-800 bg-amber-50 hover:bg-amber-100 transition border border-amber-200">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20Paket%20Kualitatif%20NVivo" target="_blank" class="mt-6 block w-full text-center py-2.5 rounded-xl font-bold text-xs text-amber-800 bg-amber-50 hover:bg-amber-100 transition border border-amber-200">
                     Pilih Paket Kualitatif
                 </a>
             </div>

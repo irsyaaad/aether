@@ -58,7 +58,7 @@
         <div class="mt-12 bg-white rounded-3xl p-8 border border-slate-200 text-center max-w-3xl mx-auto shadow-sm">
             <h3 class="text-xl font-bold text-[#102654]">Siap Menjadi Awardee Beasiswa Selanjutnya?</h3>
             <p class="text-slate-600 text-sm mt-2">Daftar sekarang untuk sesi review awal profil dan esai beasiswamu.</p>
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Mentoring%20Beasiswa" target="_blank" class="mt-6 inline-block px-8 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Mentoring%20Beasiswa" target="_blank" class="mt-6 inline-block px-8 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow">
                 Hubungi Mentor Beasiswa
             </a>
         </div>

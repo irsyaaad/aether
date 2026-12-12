@@ -56,7 +56,7 @@
         </div>
 
         <div class="mt-12 text-center">
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Mentoring%20Lomba%20LKTI%20PKM" target="_blank" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-lg hover:opacity-95">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Mentoring%20Lomba%20LKTI%20PKM" target="_blank" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-lg hover:opacity-95">
                 <span>Konsultasi Ide Lomba</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>

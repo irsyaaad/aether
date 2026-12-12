@@ -80,7 +80,7 @@
                 </p>
 
                 <div class="pt-4 flex flex-wrap justify-center lg:justify-start gap-3">
-                    <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20tertarik%20dengan%20pendampingan%20riset%20Aether" target="_blank" class="px-6 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-lg shadow-amber-500/20 transition">
+                    <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20tertarik%20dengan%20pendampingan%20riset%20Aether" target="_blank" class="px-6 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-lg shadow-amber-500/20 transition">
                         Konsultasi dengan Mentor Ahli
                     </a>
                     <a href="{{ url('/layanan') }}" class="px-6 py-3.5 rounded-xl font-bold text-sm text-white bg-white/10 hover:bg-white/20 border border-white/20 transition">
@@ -268,7 +268,7 @@
             Jangan tunggu sampai waktu sidang mendesak. Konsultasikan rancangan model riset Anda bersama tim mentor Aether sekarang juga.
         </p>
         <div class="pt-2 flex justify-center gap-3">
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20cek%20kelayakan%20dataset%20riset%20saya" target="_blank" class="px-7 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-xl transition">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20cek%20kelayakan%20dataset%20riset%20saya" target="_blank" class="px-7 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-xl transition">
                 Mulai Diagnosis Sekarang
             </a>
             <a href="{{ url('/layanan') }}" class="px-7 py-3.5 rounded-xl font-bold text-sm text-white bg-white/10 hover:bg-white/20 border border-white/20 transition">

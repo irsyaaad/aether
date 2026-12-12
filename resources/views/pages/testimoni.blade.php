@@ -98,7 +98,7 @@
             <p class="text-slate-600 text-sm mt-2 max-w-xl mx-auto">
                 Jangan biarkan tugas akhir menunda kelulusan dan karir masa depanmu. Konsultasikan judul dan data risetmu sekarang juga!
             </p>
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20bimbingan%20skripsi/tesis" target="_blank" class="mt-6 inline-block px-8 py-3.5 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-md hover:opacity-95">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20bimbingan%20skripsi/tesis" target="_blank" class="mt-6 inline-block px-8 py-3.5 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-md hover:opacity-95">
                 Konsultasi Bebas Biaya Sekarang
             </a>
         </div>

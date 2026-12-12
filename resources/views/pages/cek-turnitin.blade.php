@@ -53,7 +53,7 @@
                         <span class="font-bold text-emerald-600">Aktif</span>
                     </div>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20Cek%20Turnitin%20No%20Repository" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-md hover:opacity-95">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20Cek%20Turnitin%20No%20Repository" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#2B8BD1] to-[#1768B5] shadow-md hover:opacity-95">
                     Kirim Dokumen via WhatsApp
                 </a>
             </div>
@@ -81,7 +81,7 @@
                         <span class="font-bold text-emerald-600">Gratis 2x</span>
                     </div>
                 </div>
-                <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Parafrase%20Similarity%20Turnitin" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#F29B3A] to-[#F6C75A] shadow-md hover:opacity-95">
+                <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20mau%20konsultasi%20Parafrase%20Similarity%20Turnitin" target="_blank" class="mt-8 block w-full text-center py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-[#F29B3A] to-[#F6C75A] shadow-md hover:opacity-95">
                     Konsultasi Parafrase
                 </a>
             </div>

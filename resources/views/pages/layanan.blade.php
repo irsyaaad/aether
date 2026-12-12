@@ -118,7 +118,7 @@
                 </p>
 
                 <div class="pt-4 flex flex-wrap justify-center lg:justify-start gap-3">
-                    <a href="https://wa.me/6285745143123?text=Halo%20Aether%20Data%20Lab,%20saya%20ingin%20konsultasi%20layanan%20olah%20data" target="_blank" class="px-6 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-lg shadow-amber-500/20 transition">
+                    <a href="https://wa.me/6285196976282?text=Halo%20Aether%20Data%20Lab,%20saya%20ingin%20konsultasi%20layanan%20olah%20data" target="_blank" class="px-6 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-lg shadow-amber-500/20 transition">
                         Konsultasi Diagnosis Data Gratis
                     </a>
                     <a href="{{ url('/#data-packages') }}" class="px-6 py-3.5 rounded-xl font-bold text-sm text-white bg-white/10 hover:bg-white/20 border border-white/20 transition">
@@ -189,7 +189,7 @@
                         <div class="flex items-center gap-2"><span class="text-[#2B8BD1]">●</span> Script sintaks / do-file disertakan</div>
                     </div>
                     <div class="pt-4">
-                        <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20olah%20data%20Kuantitatif%20(SPSS/EViews)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-[#1768B5] hover:bg-[#102654] transition">
+                        <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20olah%20data%20Kuantitatif%20(SPSS/EViews)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-[#1768B5] hover:bg-[#102654] transition">
                             <span>Konsultasi Kuantitatif</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                         </a>
@@ -218,7 +218,7 @@
                         <div class="flex items-center gap-2"><span class="text-[#F29B3A]">●</span> HTMT &amp; Fornell-Larcker matrix</div>
                     </div>
                     <div class="pt-4">
-                        <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20SEM-PLS%20(SmartPLS/AMOS)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-[#102654] bg-[#F6C75A] hover:bg-amber-300 transition">
+                        <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20SEM-PLS%20(SmartPLS/AMOS)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-[#102654] bg-[#F6C75A] hover:bg-amber-300 transition">
                             <span>Konsultasi SEM-PLS</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                         </a>
@@ -241,7 +241,7 @@
                         <div class="flex items-center gap-2"><span class="text-emerald-600">●</span> Audit trail keabsahan data</div>
                     </div>
                     <div class="pt-4">
-                        <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20Kualitatif%20(NVivo/ATLAS.ti)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-emerald-700 hover:bg-emerald-800 transition">
+                        <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20konsultasi%20Kualitatif%20(NVivo/ATLAS.ti)" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-emerald-700 hover:bg-emerald-800 transition">
                             <span>Konsultasi Kualitatif</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                         </a>
@@ -270,7 +270,7 @@
                         <div class="flex items-center gap-2"><span class="text-[#2B8BD1]">●</span> Rekaman video sesi bimbingan</div>
                     </div>
                     <div class="pt-4">
-                        <a href="https://wa.me/6285745143123?text=Halo%20Aether,%20saya%20ingin%20jadwal%20Bimbingan%20Privat%20Simulasi%20Sidang" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition">
+                        <a href="https://wa.me/6285196976282?text=Halo%20Aether,%20saya%20ingin%20jadwal%20Bimbingan%20Privat%20Simulasi%20Sidang" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-[#102654] hover:bg-[#1768B5] transition">
                             <span>Jadwalkan Sesi Mentor</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
                         </a>
@@ -291,7 +291,7 @@
             Kirimkan draft bab 3 atau dataset mentah kamu. Tim konsultan metodologi Aether siap melakukan diagnosis awal tanpa biaya.
         </p>
         <div class="pt-2 flex justify-center gap-3">
-            <a href="https://wa.me/6285745143123?text=Halo%20Aether%20Data%20Lab,%20mau%20konsultasi%20cek%20dataset" target="_blank" class="px-7 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-xl transition">
+            <a href="https://wa.me/6285196976282?text=Halo%20Aether%20Data%20Lab,%20mau%20konsultasi%20cek%20dataset" target="_blank" class="px-7 py-3.5 rounded-xl font-bold text-sm text-[#102654] bg-[#F6C75A] hover:bg-amber-300 shadow-xl transition">
                 Chat Konsultan Sekarang
             </a>
             <a href="{{ url('/register') }}" class="px-7 py-3.5 rounded-xl font-bold text-sm text-white bg-white/10 hover:bg-white/20 border border-white/20 transition">
